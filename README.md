@@ -30,6 +30,9 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Logbook dan laporan progres (Google Docs) | https://docs.google.com/document/d/1tOlJzJXo69OO0GosJLTqqV8wn-BfhNCOPsxJ8ybGRBc/edit |
 | Surat pernyataan bersama publikasi (Google Docs) | https://docs.google.com/document/d/11kXmJSGqJ3e796xXlXOJMvHEHTUadMfn3ijglDs2T1E/edit |
 | Video logbook Afnan Imadurrosyad | https://youtu.be/z6ddKutoiLw |
+| Video logbook Reksa Ariel Saputra | https://youtu.be/LgKv7cF5l14 |
+| Video logbook Muhammad Refah Alfarabi | https://youtu.be/Bq__SKOXc-c |
+| Video logbook Abror Hidayat | https://youtu.be/O-GKeVEDhgQ |
 | Artikel ilmiah | Bukti submit terlampir pada berkas K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf, LoA menyusul bila terbit |
 
 ## Berkas dalam repositori ini
