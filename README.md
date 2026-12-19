@@ -36,15 +36,15 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 
 | Berkas | Keterangan |
 | --- | --- |
-| K01_WayGalih_LaporanAkhir.docx dan .pdf | Laporan akhir sesuai template Proyek SDGs Desa |
-| K01_WayGalih_SlidePresentasiAkhir.pptx | Slide presentasi akhir |
+| K01_WayGalih_LaporanAkhir.pdf | Laporan akhir sesuai template Proyek SDGs Desa |
+| K01_WayGalih_SlidePresentasiAkhir.pdf | Slide presentasi akhir |
 | K01_WayGalih_BAST.pdf | Berita Acara Serah Terima |
 | K01_WayGalih_BuktiSubmitMediaMassa.pdf | Bukti submit artikel media massa |
 | K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf | Bukti submit artikel ilmiah |
-| K01_WayGalih_SuratPernyataanPublikasi.docx | Surat pernyataan bersama publikasi kegiatan di media massa |
-| K01_WayGalih_DokumenIzinDanEtika.docx | Izin mitra, izin publikasi data dan foto, pernyataan orisinalitas, pengungkapan penggunaan AI |
-| K01_WayGalih_UserGuide.docx | Panduan pengguna pengelolaan website untuk staf sekolah |
-| K01_WayGalih_LogbookDanLaporanProgres.docx | Logbook individu dan laporan progres kelompok |
+| K01_WayGalih_SuratPernyataanPublikasi.pdf | Surat pernyataan bersama publikasi kegiatan di media massa |
+| K01_WayGalih_DokumenIzinDanEtika.pdf | Izin mitra, izin publikasi data dan foto, pernyataan orisinalitas, pengungkapan penggunaan AI |
+| K01_WayGalih_UserGuide.pdf | Panduan pengguna pengelolaan website untuk staf sekolah |
+| K01_WayGalih_LogbookDanLaporanProgres.pdf | Logbook individu dan laporan progres kelompok |
 
 ## Keberlanjutan
 
