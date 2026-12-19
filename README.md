@@ -30,6 +30,7 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Video logbook Reksa Ariel Saputra | https://youtu.be/LgKv7cF5l14 |
 | Video logbook Muhammad Refah Alfarabi | https://youtu.be/Bq__SKOXc-c |
 | Video logbook Abror Hidayat | https://youtu.be/O-GKeVEDhgQ |
+| Video logbook M. Rif'at Syauki | https://youtu.be/cFXlIsahEvI |
 | Artikel ilmiah | Bukti submit terlampir pada berkas K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf, LoA menyusul bila terbit |
 
 ## Berkas dalam repositori ini
