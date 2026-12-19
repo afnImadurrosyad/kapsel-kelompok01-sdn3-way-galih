@@ -29,7 +29,7 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Laporan akhir (Google Docs) | https://docs.google.com/document/d/1hhV0pngUfqJrKcbffnByjOqJjLUJMhVwEttDJT85nm0/edit |
 | Logbook dan laporan progres (Google Docs) | https://docs.google.com/document/d/1tOlJzJXo69OO0GosJLTqqV8wn-BfhNCOPsxJ8ybGRBc/edit |
 | Surat pernyataan bersama publikasi (Google Docs) | https://docs.google.com/document/d/11kXmJSGqJ3e796xXlXOJMvHEHTUadMfn3ijglDs2T1E/edit |
-| Video demonstrasi dan logbook | Menyusul, tautan YouTube tiap anggota dikumpulkan terpisah |
+| Video logbook Afnan Imadurrosyad | https://youtu.be/z6ddKutoiLw |
 | Artikel ilmiah | Bukti submit terlampir pada berkas K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf, LoA menyusul bila terbit |
 
 ## Berkas dalam repositori ini
