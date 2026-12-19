@@ -26,9 +26,6 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Artikel media massa | https://s.itera.id/ArtikelMediaMassa |
 | Folder lampiran | https://drive.google.com/drive/folders/1Wo0cymPh3-2B9xnesT5C8oIiscRJwLnc?usp=drive_link |
 | Folder luaran kelompok | https://s.itera.ac.id/e4apTI |
-| Laporan akhir (Google Docs) | https://docs.google.com/document/d/1hhV0pngUfqJrKcbffnByjOqJjLUJMhVwEttDJT85nm0/edit |
-| Logbook dan laporan progres (Google Docs) | https://docs.google.com/document/d/1tOlJzJXo69OO0GosJLTqqV8wn-BfhNCOPsxJ8ybGRBc/edit |
-| Surat pernyataan bersama publikasi (Google Docs) | https://docs.google.com/document/d/11kXmJSGqJ3e796xXlXOJMvHEHTUadMfn3ijglDs2T1E/edit |
 | Video logbook Afnan Imadurrosyad | https://youtu.be/z6ddKutoiLw |
 | Video logbook Reksa Ariel Saputra | https://youtu.be/LgKv7cF5l14 |
 | Video logbook Muhammad Refah Alfarabi | https://youtu.be/Bq__SKOXc-c |
@@ -39,15 +36,15 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 
 | Berkas | Keterangan |
 | --- | --- |
-| K01_WayGalih_LaporanAkhir.pdf | Laporan akhir sesuai template Proyek SDGs Desa |
-| K01_WayGalih_SlidePresentasiAkhir.pdf | Slide presentasi akhir |
-| K01_WayGalih_BAST.pdf | Berita Acara Serah Terima |
-| K01_WayGalih_BuktiSubmitMediaMassa.pdf | Bukti submit artikel media massa |
-| K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf | Bukti submit artikel ilmiah |
-| K01_WayGalih_SuratPernyataanPublikasi.pdf | Surat pernyataan bersama publikasi kegiatan di media massa |
-| K01_WayGalih_DokumenPenggunaanAI.pdf | Pengungkapan penggunaan kecerdasan buatan (AI) |
-| K01_WayGalih_UserGuide.pdf | Panduan pengguna pengelolaan website untuk staf sekolah |
-| K01_WayGalih_LogbookDanLaporanProgres.pdf | Logbook individu dan laporan progres kelompok |
+| [K01_WayGalih_LaporanAkhir.pdf](K01_WayGalih_LaporanAkhir.pdf) | Laporan akhir sesuai template Proyek SDGs Desa |
+| [K01_WayGalih_SlidePresentasiAkhir.pdf](K01_WayGalih_SlidePresentasiAkhir.pdf) | Slide presentasi akhir |
+| [K01_WayGalih_BAST.pdf](K01_WayGalih_BAST.pdf) | Berita Acara Serah Terima |
+| [K01_WayGalih_BuktiSubmitMediaMassa.pdf](K01_WayGalih_BuktiSubmitMediaMassa.pdf) | Bukti submit artikel media massa |
+| [K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf](K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf) | Bukti submit artikel ilmiah |
+| [K01_WayGalih_SuratPernyataanPublikasi.pdf](K01_WayGalih_SuratPernyataanPublikasi.pdf) | Surat pernyataan bersama publikasi kegiatan di media massa |
+| [K01_WayGalih_DokumenPenggunaanAI.pdf](K01_WayGalih_DokumenPenggunaanAI.pdf) | Pengungkapan penggunaan kecerdasan buatan (AI) |
+| [K01_WayGalih_UserGuide.pdf](K01_WayGalih_UserGuide.pdf) | Panduan pengguna pengelolaan website untuk staf sekolah |
+| [K01_WayGalih_LogbookDanLaporanProgres.pdf](K01_WayGalih_LogbookDanLaporanProgres.pdf) | Logbook individu dan laporan progres kelompok |
 
 ## Keberlanjutan
 
