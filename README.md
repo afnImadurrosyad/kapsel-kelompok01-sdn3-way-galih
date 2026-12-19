@@ -1,0 +1,51 @@
+# K01 Way Galih - Pengumpulan UAS dan Laporan Akhir Kapita Selekta
+
+Proyek SDGs Desa: Pembuatan Website Informasi Sekolah SDN 3 Way Galih Terintegrasi Content Management System yang Mudah Digunakan sebagai Media Informasi Sekolah dan Mendukung SDGs 4: Pendidikan Berkualitas.
+
+Mata Kuliah Kapita Selekta (IF25-41031), Program Studi Teknik Informatika, Institut Teknologi Sumatera. Desa mitra: Desa Way Galih, Kecamatan Tanjung Bintang, Kabupaten Lampung Selatan. SDGs Desa Tujuan 4, indikator 4.a.1.
+
+## Anggota Kelompok 01
+
+| No | Nama | NIM | Peran |
+| --- | --- | --- | --- |
+| 1 | Afnan Imadurrosyad | 124140125 | Project Manager |
+| 2 | Reksa Ariel Saputra | 124140119 | Front End Developer |
+| 3 | Abror Hidayat | 124140047 | Software Tester |
+| 4 | Febrian Yoel Anggara Saputra | 124140031 | Front End Developer |
+| 5 | M. Rif'at Syauki | 124140138 | Back End Developer |
+| 6 | Muhammad Refah Alfarabi | 124140216 | UI/UX Design |
+
+Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
+
+## Tautan luaran
+
+| Luaran | Tautan |
+| --- | --- |
+| Website produk | https://sdn-3-way-galih.vercel.app |
+| Repositori produk | https://github.com/SDN3WayGalih/KapitaSelekta |
+| Artikel media massa | https://s.itera.id/ArtikelMediaMassa |
+| Folder lampiran | https://drive.google.com/drive/folders/1Wo0cymPh3-2B9xnesT5C8oIiscRJwLnc?usp=drive_link |
+| Folder luaran kelompok | https://s.itera.ac.id/e4apTI |
+| Laporan akhir (Google Docs) | https://docs.google.com/document/d/1hhV0pngUfqJrKcbffnByjOqJjLUJMhVwEttDJT85nm0/edit |
+| Logbook dan laporan progres (Google Docs) | https://docs.google.com/document/d/1tOlJzJXo69OO0GosJLTqqV8wn-BfhNCOPsxJ8ybGRBc/edit |
+| Surat pernyataan bersama publikasi (Google Docs) | https://docs.google.com/document/d/11kXmJSGqJ3e796xXlXOJMvHEHTUadMfn3ijglDs2T1E/edit |
+| Video demonstrasi dan logbook | Menyusul, tautan YouTube tiap anggota dikumpulkan terpisah |
+| Artikel ilmiah | Bukti submit terlampir pada berkas K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf, LoA menyusul bila terbit |
+
+## Berkas dalam repositori ini
+
+| Berkas | Keterangan |
+| --- | --- |
+| K01_WayGalih_LaporanAkhir.docx dan .pdf | Laporan akhir sesuai template Proyek SDGs Desa |
+| K01_WayGalih_SlidePresentasiAkhir.pptx | Slide presentasi akhir |
+| K01_WayGalih_BAST.pdf | Berita Acara Serah Terima |
+| K01_WayGalih_BuktiSubmitMediaMassa.pdf | Bukti submit artikel media massa |
+| K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf | Bukti submit artikel ilmiah |
+| K01_WayGalih_SuratPernyataanPublikasi.docx | Surat pernyataan bersama publikasi kegiatan di media massa |
+| K01_WayGalih_DokumenIzinDanEtika.docx | Izin mitra, izin publikasi data dan foto, pernyataan orisinalitas, pengungkapan penggunaan AI |
+| K01_WayGalih_UserGuide.docx | Panduan pengguna pengelolaan website untuk staf sekolah |
+| K01_WayGalih_LogbookDanLaporanProgres.docx | Logbook individu dan laporan progres kelompok |
+
+## Keberlanjutan
+
+Pengelolaan harian website dilakukan kepala sekolah bersama staf tata usaha yang ditunjuk melalui panel admin. Rencana hosting: migrasi dari layanan tingkat gratis ke hosting berbayar dan domain resmi sekolah dengan perkiraan biaya Rp800.000 dari dana sekolah.
