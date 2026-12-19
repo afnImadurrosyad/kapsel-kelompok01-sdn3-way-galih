@@ -2,7 +2,7 @@
 
 Proyek SDGs Desa: Pembuatan Website Informasi Sekolah SDN 3 Way Galih Terintegrasi Content Management System yang Mudah Digunakan sebagai Media Informasi Sekolah dan Mendukung SDGs 4: Pendidikan Berkualitas.
 
-Mata Kuliah Kapita Selekta (IF25-41031), Program Studi Teknik Informatika, Institut Teknologi Sumatera. Desa mitra: Desa Way Galih, Kecamatan Tanjung Bintang, Kabupaten Lampung Selatan. SDGs Desa Tujuan 4, indikator 4.a.1.
+Mata Kuliah Kapita Selekta (IF25-41031), Program Studi Teknik Informatika, Institut Teknologi Sumatera. Desa mitra: Desa Way Galih, Kecamatan Tanjung Bintang, Kabupaten Lampung Selatan. SDGs Desa Tujuan 4, indikator 4.4.1.a.
 
 ## Anggota Kelompok 01
 
