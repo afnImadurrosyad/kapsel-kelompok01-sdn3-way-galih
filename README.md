@@ -42,7 +42,6 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | K01_WayGalih_BuktiSubmitMediaMassa.pdf | Bukti submit artikel media massa |
 | K01_WayGalih_BuktiSubmitArtikelIlmiah.pdf | Bukti submit artikel ilmiah |
 | K01_WayGalih_SuratPernyataanPublikasi.pdf | Surat pernyataan bersama publikasi kegiatan di media massa |
-| K01_WayGalih_DokumenIzinDanEtika.pdf | Izin mitra, izin publikasi data dan foto, pernyataan orisinalitas, pengungkapan penggunaan AI |
 | K01_WayGalih_DokumenPenggunaanAI.pdf | Pengungkapan penggunaan kecerdasan buatan (AI) |
 | K01_WayGalih_UserGuide.pdf | Panduan pengguna pengelolaan website untuk staf sekolah |
 | K01_WayGalih_LogbookDanLaporanProgres.pdf | Logbook individu dan laporan progres kelompok |
